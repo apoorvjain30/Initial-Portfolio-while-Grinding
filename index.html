@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Apoorv Jain — Penetration Tester & Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Apoorv Jain — aspiring penetration tester and full-stack developer specializing in cyber security." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="scanline" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">apoorv<span class="dot">.</span>jain</a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#security">Security</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="assets/Apoorv_Jain_Resume.pdf" download class="btn btn-ghost nav-resume">Resume</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="status-line">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="mono">available for internships &amp; opportunities</span>
+      </div>
+
+      <p class="mono prompt"><span class="prompt-user">apoorv@security</span><span class="prompt-sep">:~$</span> <span id="typed"></span><span class="cursor">_</span></p>
+
+      <h1 class="hero-name">Apoorv Jain</h1>
+      <p class="hero-role">Aspiring Penetration Tester &amp; Full-Stack Developer</p>
+      <p class="hero-sub">B.Tech CSE student specializing in Cyber Security at Acropolis Institute of Technology and Research, Indore. I like understanding how systems break, so I can help build ones that don't.</p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="assets/Apoorv_Jain_Resume.pdf" download class="btn btn-outline">Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section-inner about-grid">
+      <div class="photo-wrap">
+        <img src="assets/profile.jpg" alt="Apoorv Jain" class="profile-photo" />
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow mono">01 / About</p>
+        <h2>A student who'd rather break things properly than not understand them at all</h2>
+        <p>I'm a Computer Science Engineering student specializing in Cyber Security at Acropolis Institute of Technology and Research, Indore, RGPV (2023–2027). My focus is penetration testing and full-stack web development — I spend most of my time either working through TryHackMe rooms or building tools that put that knowledge to use, like malware detection systems and AI-assisted applications.</p>
+        <p>I'm still early in this path, and I'm upfront about that. What I bring is curiosity, a fast learning curve, and consistent hands-on practice — 42 completed rooms and counting.</p>
+        <div class="about-facts">
+          <div class="fact">
+            <span class="fact-label mono">Based in</span>
+            <span class="fact-value">Chhatarpur, Madhya Pradesh, India</span>
+          </div>
+          <div class="fact">
+            <span class="fact-label mono">Studying</span>
+            <span class="fact-value">B.Tech CSE (Cyber Security), 2023–2027</span>
+          </div>
+          <div class="fact">
+            <span class="fact-label mono">Focus</span>
+            <span class="fact-value">Penetration Testing · Full-Stack Development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="section-inner">
+      <p class="eyebrow mono">02 / Skills</p>
+      <h2>What I work with</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <p class="skill-cat mono">Security</p>
+          <p class="skill-name">Penetration Testing</p>
+        </div>
+        <div class="skill-card">
+          <p class="skill-cat mono">Language</p>
+          <p class="skill-name">C / C++ <span class="skill-note">— Data Structures &amp; Algorithms</span></p>
+        </div>
+        <div class="skill-card">
+          <p class="skill-cat mono">Language</p>
+          <p class="skill-name">Python</p>
+        </div>
+        <div class="skill-card">
+          <p class="skill-cat mono">Language</p>
+          <p class="skill-name">JavaScript</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <p class="eyebrow mono">03 / Projects</p>
+      <h2>Things I've built</h2>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <p class="project-tag mono">Security Tool</p>
+            <h3>USB Malware Detection System</h3>
+          </div>
+          <p class="project-desc">A system built to detect malicious files and behavior, including real-time scanning of connected USB devices — aimed at catching threats before they spread from removable media.</p>
+          <div class="project-stack">
+            <span class="stack-pill">Python</span>
+            <span class="stack-pill">Malware Analysis</span>
+            <span class="stack-pill">USB Security</span>
+          </div>
+          <a href="https://github.com/apoorvjain30/usb-malware-detection" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <p class="project-tag mono">AI / RAG</p>
+            <h3>AI Campus Policy Navigator</h3>
+          </div>
+          <p class="project-desc">A Retrieval-Augmented Generation assistant that lets students and staff query and navigate campus policies conversationally instead of digging through PDFs.</p>
+          <div class="project-stack">
+            <span class="stack-pill">Python</span>
+            <span class="stack-pill">RAG</span>
+            <span class="stack-pill">LLM</span>
+          </div>
+          <p class="project-note">Built for the <strong>AI for Impact 2.0</strong> hackathon. Certificate pending.</p>
+          <a href="https://github.com/apoorvjain30/ai-campus-policy-navigator" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECURITY / TRYHACKME + CERTS -->
+  <section id="security" class="section section-alt">
+    <div class="section-inner">
+      <p class="eyebrow mono">04 / Security Practice</p>
+      <h2>TryHackMe &amp; Certifications</h2>
+
+      <div class="thm-card">
+        <div class="thm-head">
+          <div>
+            <p class="thm-handle">affoorrvv <span class="thm-title">[0x7][ADEPT]</span></p>
+            <p class="thm-tagline">Aspiring and Upcoming Cyber Security Professional</p>
+          </div>
+          <a href="https://tryhackme.com/p/affoorrvv" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View Profile →</a>
+        </div>
+        <div class="thm-stats">
+          <div class="thm-stat">
+            <span class="thm-stat-value">Top 15%</span>
+            <span class="thm-stat-label mono">Rank</span>
+          </div>
+          <div class="thm-stat">
+            <span class="thm-stat-value">9</span>
+            <span class="thm-stat-label mono">Badges</span>
+          </div>
+          <div class="thm-stat">
+            <span class="thm-stat-value">42</span>
+            <span class="thm-stat-label mono">Rooms Completed</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="certs-grid">
+        <div class="cert-card">
+          <p class="cert-org mono">IIT Madras · NPTEL/SWAYAM</p>
+          <p class="cert-name">The Joy of Computing using Python</p>
+          <p class="cert-meta">Elite — 81% · 12-week course</p>
+        </div>
+        <div class="cert-card">
+          <p class="cert-org mono">IIT Roorkee · NPTEL/SWAYAM</p>
+          <p class="cert-name">Fundamentals of Object Oriented Programming</p>
+          <p class="cert-meta">Elite — 65% · 12-week course</p>
+        </div>
+        <div class="cert-card">
+          <p class="cert-org mono">Acropolis Group · AITR ACM / IEEE MP</p>
+          <p class="cert-name">Prayatna 3.0 — National Hackathon</p>
+          <p class="cert-meta">Participation · 36-hour hackathon · Team DataDrift</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="section-inner">
+      <p class="eyebrow mono">05 / Education</p>
+      <h2>Academic record</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <p class="timeline-period mono">2023 — 2027</p>
+            <p class="timeline-title">B.Tech, Computer Science &amp; Engineering (Cyber Security)</p>
+            <p class="timeline-org">Acropolis Institute of Technology and Research, Indore — RGPV University</p>
+            <p class="timeline-meta">CGPA: 6.39</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <p class="timeline-period mono">2023</p>
+            <p class="timeline-title">HSC (12th)</p>
+            <p class="timeline-org">Govt. Excellence School No. 1, Chhatarpur, M.P. Board</p>
+            <p class="timeline-meta">74.8%</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <p class="timeline-period mono">2021</p>
+            <p class="timeline-title">SSC (10th)</p>
+            <p class="timeline-org">Govt. Excellence School No. 1, Chhatarpur, M.P. Board</p>
+            <p class="timeline-meta">89.6%</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-contact">
+    <div class="section-inner contact-inner">
+      <p class="eyebrow mono">06 / Contact</p>
+      <h2>Let's talk</h2>
+      <p class="contact-sub">Open to internships, freelance work, and anything security or full-stack related. The fastest way to reach me is email.</p>
+      <a href="mailto:apoorvjain241061@acropolis.in" class="contact-email">apoorvjain241061@acropolis.in</a>
+      <div class="contact-links">
+        <a href="https://github.com/apoorvjain30" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/apoorv-jain-3b4873391" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://tryhackme.com/p/affoorrvv" target="_blank" rel="noopener">TryHackMe</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Apoorv Jain. Built with care, deployed on Vercel.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
